@@ -4,8 +4,10 @@
 	"private": true,
 	"scripts": {
 		"dev": "next dev",
+		"dev:keychain": "OMDB_API_KEY=$(security find-generic-password -s omdb-api -w) next dev",
 		"build": "next build",
 		"start": "next start",
+		"start:keychain": "OMDB_API_KEY=$(security find-generic-password -s omdb-api -w) next start",
 		"lint": "eslint .",
 		"stylelint": "stylelint \"styles/**/*.scss\"",
 		"stylelint:fix": "stylelint --fix \"styles/**/*.scss\"",
